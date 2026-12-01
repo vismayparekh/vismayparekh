@@ -4,6 +4,8 @@
 
 ---
 
+[**Ask about my projects**](https://folio-bot.vercel.app/chat "README Chat Widget") · Chat with my portfolio using my public GitHub project documentation.
+
 # 👨‍💻 Professional Summary
 
 I am a **Full Stack Python & AI Engineer** focused on designing scalable backend systems, intelligent AI-driven applications, and cloud-native microservices architectures.
