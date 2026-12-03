@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vismay Parekh’s engineering portfolio. Python, full-stack development, cloud platforms and AIOps.">
+<title>Vismay Parekh — Engineering Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="progress" aria-hidden="true"></div>
+<header><div class="wrap nav">
+<a class="brand" href="#main"><span>VP</span> Vismay Parekh</a>
+<nav aria-label="Main navigation"><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main id="main">
+<section class="wrap hero" aria-labelledby="intro">
+<div class="intro">
+<p class="label">PYTHON / FULL STACK / AIOPS</p>
+<h1 id="intro">Vismay<br><em>Parekh.</em></h1>
+<p class="lede">I build AI applications, the cloud platforms they run on, and the tools to see how they’re performing.</p>
+<div class="actions"><a class="button primary" href="#work">Explore projects</a><a class="button" href="https://folio-bot.vercel.app/chat">Ask FolioBot</a></div>
+</div>
+<div class="console">
+<div class="console-head"><span>AI application lifecycle</span><span class="tag">INTERACTIVE MODEL</span></div>
+<div class="diagram">
+<canvas aria-hidden="true"></canvas>
+<div class="nodes" aria-label="Explore the application lifecycle">
+<button type="button" data-stage="build" aria-pressed="true">Build</button>
+<button type="button" data-stage="deploy" aria-pressed="false">Deploy</button>
+<button type="button" data-stage="observe" aria-pressed="false">Observe</button>
+</div>
+</div>
+<div class="stage" aria-live="polite"><strong id="stage-title">Build the application</strong><p id="stage-text">Connect a React interface to Python APIs, retrieval pipelines, and model or tool calls.</p></div>
+</div>
+</section>
+<section class="section wrap" id="work">
+<p class="label">PUBLIC WORK</p>
+<h2>Selected projects</h2>
+<div class="projects">
+<article class="project feature">
+<div class="project-copy">
+<p class="label">AI ASSISTANT</p><h3>FolioBot</h3>
+<p>Ask questions about my public GitHub projects and follow the citations back to their documentation.</p>
+<div class="actions"><a class="button primary" href="https://folio-bot.vercel.app/chat">Open chat</a><a class="button" href="https://github.com/vismayparekh/folio-bot">Source code</a></div>
+</div>
+<div class="sample">
+<p class="label">QUESTIONS TO TRY</p>
+<button class="prompt" type="button">Which projects use Python?</button>
+<button class="prompt" type="button">How does FlagShip evaluate feature flags?</button>
+<button class="prompt" type="button">How does AI Support Desk triage tickets?</button>
+<p id="copy-status" role="status">Select a question to copy it.</p>
+</div>
+</article>
+<article class="project small">
+<p class="label">APPLIED AI</p><h3>AI Support Desk</h3>
+<p>A full-stack ticketing app that classifies requests, assesses sentiment and priority, and drafts replies. Admins can follow trends in an analytics dashboard.</p>
+<div class="actions"><a class="button" href="https://ai-supportdesk-app.netlify.app/">Live demo</a><a class="plain" href="https://github.com/vismayparekh/ai-support-desk">Source code</a></div>
+</article>
+<article class="project small">
+<p class="label">RELEASE ENGINEERING</p><h3>FlagShip</h3>
+<p>A feature flag platform with environment-level targeting, percentage rollouts, role-based access, and an audit log.</p>
+<div class="actions"><a class="button" href="https://flagship-feature-flags.vercel.app/">Live demo</a><a class="plain" href="https://github.com/vismayparekh/flagship-feature-flags">Source code</a></div>
+</article>
+</div>
+</section>
+<section class="section wrap" id="experience">
+<p class="label">CAREER</p><h2>Experience</h2>
+<div class="timeline">
+<details open><summary><span>Deloitte<small>Python Full Stack &amp; AIOps Engineer</small></span><time>Mar 2026 – Present</time></summary>
+<div class="detail"><p>Build an enterprise AIOps platform for provisioning, deploying, and observing generative AI, agentic AI, and retrieval workloads.</p><ul><li>Automate application scaffolding and GitOps releases with Backstage, GitHub Actions, Helm, and Argo CD on Azure Red Hat OpenShift.</li><li>Integrate tool calls, retrieval, and model inference into Python APIs. Track traces, token usage, and latency with Langfuse.</li></ul></div></details>
+<details><summary><span>IBM<small>Full Stack Python Developer</small></span><time>May 2024 – Feb 2026</time></summary>
+<div class="detail"><p>Developed an AWS observability and automation platform for telemetry processing and AI-assisted insights.</p><ul><li>Built Python services and event-driven pipelines for ingestion and analytics, with React dashboards for monitoring.</li><li>Integrated anomaly detection, predictive workflows, and regression checks into delivery pipelines.</li></ul></div></details>
+<details><summary><span>BNY Mellon<small>Python Developer</small></span><time>May 2020 – Jul 2023</time></summary>
+<div class="detail"><p>Built backend services and data pipelines for an enterprise-scale AWS data lakehouse.</p><ul><li>Developed batch and event-driven ingestion and ETL workflows.</li><li>Exposed curated datasets and financial KPIs through APIs and React dashboards.</li></ul></div></details>
+</div>
+</section>
+<section class="section wrap credentials" aria-labelledby="education">
+<div><p class="label">EDUCATION</p><h2 id="education">Binghamton University</h2><p>M.S. in Information Technology · May 2025</p></div>
+<div><p class="label">CERTIFICATIONS</p><ul><li>AWS Certified Solutions Architect – Associate</li><li>AWS Certified Cloud Practitioner</li><li>Microsoft Azure Fundamentals (AZ-900)</li><li>Meta Front-End Developer</li></ul></div>
+</section>
+</main>
+<footer class="wrap section" id="contact"><p class="label">CONTACT</p><h2>Get in touch</h2><div class="actions"><a class="button primary" href="mailto:vismayparekh0398@gmail.com">Email Vismay</a><a class="button" href="https://github.com/vismayparekh">GitHub profile</a></div></footer>
+</body>
+</html>

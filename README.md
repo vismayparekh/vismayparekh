@@ -1,134 +1,54 @@
-<!-- ================= HEADER ================= -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=170&section=header&text=Vismay%20Parekh&fontSize=42&fontColor=ffffff&animation=fadeIn"/>
+# Vismay Parekh
 
+**Full-stack Python & AI engineer**
 
----
+I build backend APIs, React applications, and AI tools that help people work with information. My interests include retrieval-augmented generation, API design, and cloud deployment.
 
-[**Ask about my projects**](https://folio-bot.vercel.app/chat "README Chat Widget") · Chat with my portfolio using my public GitHub project documentation.
+[Chat about my projects](https://folio-bot.vercel.app/chat "README Chat Widget") · [Browse repositories](https://github.com/vismayparekh?tab=repositories) · [Email me](mailto:vismayparekh0398@gmail.com)
 
-# 👨‍💻 Professional Summary
+## Featured projects
 
-I am a **Full Stack Python & AI Engineer** focused on designing scalable backend systems, intelligent AI-driven applications, and cloud-native microservices architectures.
+### FolioBot
 
-I specialize in:
+A portfolio assistant that answers questions about public GitHub projects and cites the project documentation it used.
 
-- 🔹 High-performance backend systems (FastAPI, Django)
-- 🔹 Modern frontend development (React + TypeScript)
-- 🔹 LLM & Retrieval-Augmented Generation (RAG) pipelines
-- 🔹 Vector databases & semantic search
-- 🔹 AWS-based scalable deployments
-- 🔹 Clean architecture & production-grade systems
+[Open the chat](https://folio-bot.vercel.app/chat) · [View source](https://github.com/vismayparekh/folio-bot)
 
-My goal is building **secure, scalable, intelligent systems** that solve real-world business problems.
+<details>
+<summary>Questions to try</summary>
 
----
+- Which projects use Python?
+- How does AI Support Desk prioritize incoming tickets?
+- How does FlagShip control which users receive a feature?
 
-# 🏗 System Architecture Expertise
+</details>
 
-```text
-                ┌────────────────────┐
-                │      Frontend      │
-                │   React / TS UI    │
-                └──────────┬─────────┘
-                           │ REST / WebSocket
-                ┌──────────▼─────────┐
-                │     Backend API     │
-                │ FastAPI / Django    │
-                └──────────┬─────────┘
-                           │
-        ┌──────────────────┼──────────────────┐
-        │                  │                  │
- ┌──────▼──────┐    ┌──────▼──────┐    ┌──────▼──────┐
- │ PostgreSQL  │    │   Redis     │    │ Vector DB   │
- │  Database   │    │  Caching    │    │ Embeddings  │
- └─────────────┘    └─────────────┘    └─────────────┘
-                           │
-                    ┌──────▼──────┐
-                    │  LLM Layer  │
-                    │ OpenAI / AI │
-                    └─────────────┘
-                           │
-                    ┌──────▼──────┐
-                    │    AWS      │
-                    │ Docker / CI │
-                    └─────────────┘
-```
+### AI Support Desk
 
-I design systems that are:
-- Scalable
-- Fault tolerant
-- Secure
-- Cost-efficient
-- AI-integrated
+A full-stack ticketing app that uses AI to classify incoming issues, assess sentiment and priority, and draft replies. An analytics dashboard helps admins track support activity.
 
----
+[Open the demo](https://ai-supportdesk-app.netlify.app/) · [View source](https://github.com/vismayparekh/ai-support-desk)
 
-# 🛠 Tech Stack
+### FlagShip
 
-## 🚀 Backend
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+A feature flag platform for targeting users and rolling out changes by environment. It includes percentage rollouts, role-based access, and an audit log.
 
-## 🎨 Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+[Open the demo](https://flagship-feature-flags.vercel.app/) · [View source](https://github.com/vismayparekh/flagship-feature-flags)
 
-## 🤖 AI / ML
-![LLM](https://img.shields.io/badge/LLM-000000?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-0052CC?style=for-the-badge)
-![Vector Database](https://img.shields.io/badge/Vector%20DB-FF6F00?style=for-the-badge)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge)
+## Tools I work with
 
-## ☁ Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge)
+- **Backend and data** · Python, FastAPI, Django, PostgreSQL, Redis
+- **Frontend** · React, TypeScript
+- **Applied AI** · LLMs, retrieval-augmented generation, vector search
+- **Deployment** · AWS, Docker, CI/CD
 
----
+## GitHub activity
 
-# 📊 GitHub Analytics
+[View my contribution history on GitHub](https://github.com/vismayparekh#contribution-activity)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vismayparekh&show_icons=true&theme=tokyonight&hide_border=true" height="165">
-  <img src="https://streak-stats.demolab.com?user=vismayparekh&theme=tokyonight&hide_border=true" height="165">
-</p>
+<details>
+<summary>Show contribution animation</summary>
 
----
+![Animated snake moving across my GitHub contribution grid](https://raw.githubusercontent.com/vismayparekh/vismayparekh/output/github-contribution-grid-snake.svg)
 
-# 📈 Contribution Activity Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vismayparekh&theme=tokyo-night&hide_border=true"/>
-</p>
-
----
-
-# 🐍 Contribution Snake Animation
-
-> ⚠️ Requires GitHub Action setup (explained below)
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/vismayparekh/vismayparekh/output/github-contribution-grid-snake.svg" />
-</p>
-
----
-
-# 🎯 Current Focus
-
-- AI-driven backend automation
-- Scalable microservices architecture
-- Retrieval-Augmented Generation systems
-- Performance optimization in distributed systems
-
----
-
-# 📫 Connect
-
-- 💼 GitHub: https://github.com/vismayparekh  
-- 📧 Email: vismayparekh0398@gmail.com  
-
----
-
-<!-- ================= FOOTER ================= -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=130&section=footer"/>
+</details>
