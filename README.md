@@ -87,9 +87,24 @@ I design systems that are:
 
 ---
 
-# 📈 GitHub Activity
+# 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=vismayparekh&amp;theme=tokyonight&amp;hide_border=true" alt="Total contributions, current streak, and longest streak" width="495" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vismayparekh&amp;theme=tokyonight" alt="GitHub contribution activity over time" width="700" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vismayparekh&amp;theme=tokyonight" alt="GitHub totals for stars, commits, pull requests, and issues" width="340" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vismayparekh&amp;theme=tokyonight" alt="Most common primary languages across repositories" width="340" />
+</p>
 
 [Explore my contribution history on GitHub](https://github.com/vismayparekh#contribution-activity)
+
+## 🐍 Contribution Snake
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/vismayparekh/vismayparekh/output/github-contribution-grid-snake.svg" alt="Animated snake moving across my GitHub contribution grid" />
